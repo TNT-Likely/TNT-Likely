@@ -1,15 +1,19 @@
 # Hey, I'm Sun Xiao (孙笑) 👋
 
-> Full-stack engineer building AI agents and cross-platform products.
+> I build useful products with AI, code, and care for the details.
 
-10 years in engineering. Creator of BeeCount and PanWatch.
+I work across AI agents, web, and mobile, with a soft spot for local-first and self-hosted software.
 
 <p>
   <kbd>🤖 AI agents</kbd>
   <kbd>🟦 TypeScript</kbd>
+  <kbd>🟢 Node.js</kbd>
+  <kbd>⚛️ React</kbd>
+  <kbd>💚 Vue</kbd>
   <kbd>🐍 Python</kbd>
   <kbd>📱 Flutter</kbd>
   <kbd>🌱 Local-first</kbd>
+  <kbd>🐳 Docker</kbd>
 </p>
 
-**Open to AI / full-stack roles** · Remote / Hangzhou / Shanghai<br>[Let's talk → sunxiaoyes@outlook.com](mailto:sunxiaoyes@outlook.com?subject=GitHub%20opportunity)
+<sub>The pinned repositories below tell the longer story.</sub>
