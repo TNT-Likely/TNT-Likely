@@ -1,8 +1,8 @@
 # Hey, I'm Sun Xiao (孙笑) 👋
 
-> I build useful products with AI, code, and care for the details.
+> Full-stack engineer building AI agents and cross-platform products.
 
-I work across AI agents, web, and mobile, with a soft spot for local-first and self-hosted software.
+10 years in engineering. Creator of BeeCount and PanWatch.
 
 <p>
   <kbd>🤖 AI agents</kbd>
@@ -12,4 +12,4 @@ I work across AI agents, web, and mobile, with a soft spot for local-first and s
   <kbd>🌱 Local-first</kbd>
 </p>
 
-<sub>The pinned repositories below tell the longer story.</sub>
+**Open to AI / full-stack roles** · Remote / Hangzhou / Shanghai<br>[Let's talk → sunxiaoyes@outlook.com](mailto:sunxiaoyes@outlook.com?subject=GitHub%20opportunity)
